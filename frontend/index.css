@@ -18,3 +18,17 @@
     width:70%;
     margin-bottom: 10px;
 }
+#navbar{
+    background-color: #ddce2d;
+    padding: 10px;
+    text-align: center;
+    margin:0;
+    margin-bottom: 2%;
+    border-style: solid;
+}
+#navbar a{
+    text-decoration: none;
+    color: black;
+    margin: 10px;
+    
+}
